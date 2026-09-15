@@ -1,19 +1,4 @@
 <p align="center">
-  <img src="https://images.weserv.nl/?url=github.com/guiimattos.png&w=200&h=200&fit=cover&mask=circle" width="200" alt="Guilherme Mattos" />
-</p>
-
-<!--
-  VERSÃO PONTILHADA (halftone):
-  1. rode o halftone.py para gerar avatar-dots.png
-  2. coloque o arquivo em assets/ e faça commit
-  3. apague o <p> acima e descomente a linha abaixo
-
-  <p align="center"><img src="./assets/avatar-dots.png" width="200" alt="Guilherme Mattos" /></p>
--->
-
-<h1 align="center">Olá, eu sou o Guilherme Mattos 👋</h1>
-
-<p align="center">
   <b>Estudante de Segurança Ofensiva (Offensive Security) & Cybersecurity</b>
 </p>
 
