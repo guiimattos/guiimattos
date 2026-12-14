@@ -13,7 +13,7 @@
 
 ### Sobre
 
-Estudante de Cybersecurity com foco em segurança ofensiva. Pratico pentest em laboratórios controlados e busco unir as visões de Red Team e Blue Team: entender como um ataque acontece para saber detectá-lo e preveni-lo.
+Estudante de Cybersecurity com foco em segurança ofensiva. Pratico pentest em laboratórios controlados e busco unir as visões de Red Team e Blue Team: entender como um ataque acontece para saber detectá-lo e preveni-lo, estudando para eJPT, 
 
 **Foco atual**
 
